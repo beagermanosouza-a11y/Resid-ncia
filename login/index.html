@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="residencia-site">
+<meta name="keywords" content="eventos, niterói, produções, cadastro">
+<meta name="author" content="Beatriz Germano">
+<title>Login</title>
+
+
+<!-- esconder telas -->
+<style>
+#telaCadastro,#telaRecuperar,#pf,#empresa,#etapaCodigo,#etapaNovaSenha{display:none;}
+</style>
+</head>
+
+<body>
+
+<!--  LOGIN -->
+<div id="telaLogin">
+<h1>Agenda Cultural</h1>
+<hr>
+
+<h2>Login</h2>
+<form action="Dados_login">
+<label for="info-log">CPF</label>
+<input id="info-log" type="text" placeholder="000.000.000-00" required>
+<br><br>
+
+<label for="info-senhalog">Senha</label>
+<input id="info-senhalog" type="password" required>
+<br><br>
+
+<input type="submit" value="Acessar">
+</form>
+
+<br>
+<button type="button" onclick="abrirCadastro()">Criar conta</button>
+<button type="button" onclick="abrirRecuperacao()">Esqueci a senha</button>
+</div>
+
+
+<!--  CADASTRO  -->
+<div id="telaCadastro">
+
+<h2>Cadastro</h2>
+<hr><br>
+<input type="radio" name="tipoConta" onclick="mostrarPF()"> Pessoa física / Pequena empresa
+<br><br>
+<input type="radio" name="tipoConta" onclick="mostrarEmpresa()"> Grandes empresas
+<br><br>
+
+<!--PESSOA-->
+<div id="pf">
+<h3>Dados pessoais</h3>
+
+<label>CPF</label>
+<input id="cpf_pf" type="text" placeholder="000.000.000-00">
+<br><br>
+
+<label>Nome completo</label>
+<input id="nome_pf" type="text">
+<br><br>
+
+<label>Data de Nascimento</label>
+<input id="data_pf" type="date">
+<br><br>
+
+<label>Email</label>
+<input id="email_pf" type="email" placeholder="xxxx@gmail.com">
+<br><br>
+
+<h3>Senha</h3>
+<label>Senha</label>
+<input id="senha_pf" type="password">
+<br><br>
+
+<label>Confirme a Senha</label>
+<input id="senha2_pf" type="password">
+</div>
+
+
+<!--EMPRESA-->
+<div id="empresa">
+<h3>Dados da empresa</h3>
+
+<label>CNPJ</label>
+<input id="cnpj_emp" type="text">
+<br><br>
+
+<label>Nome</label>
+<input id="nome_emp" type="text">
+<br><br>
+
+<label>Telefone</label>
+<input id="tel_emp" type="text" placeholder="+55 00 00000-0000">
+<br><br>
+
+<label>Email</label>
+<input id="email_rep" type="email" placeholder="xxxx@gmail.com">
+<br><br>
+
+<h3>Dados Representante</h3>
+
+<label>Nome completo</label>
+<input id="nome_rep" type="text">
+<br><br>
+
+<label>CPF </label>
+<input id="cpf_rep" type="text" placeholder="000.000.000-00">
+<br><br>
+
+<label>Data de nascimento</label>
+<input id="data_rep" type="date">
+<br><br>
+
+<h3>Senha</h3>
+
+<label>Senha</label>
+<input id="senha_emp" type="password">
+<br><br>
+
+<label>Confirme a senha</label>
+<input id="senha2_emp" type="password">
+</div>
+
+<br>
+<button type="button" onclick="validarCadastro()">Cadastrar</button>
+</div>
+
+
+<!--  RECUPERAR SENHA -->
+<div id="telaRecuperar">
+
+<div id="etapaEmail">
+<h2>Recuperar senha</h2>
+Digite seu email:<br><br>
+<input id="rec_email" type="email">
+<br><br>
+<button type="button" onclick="irParaCodigo()">Enviar código</button>
+</div>
+
+<div id="etapaCodigo">
+<h2>Verificação</h2>
+Digite o código recebido:<br><br>
+<input id="rec_codigo" type="text">
+<br><br>
+<button type="button" onclick="irParaNovaSenha()">Confirmar código</button>
+</div>
+
+<div id="etapaNovaSenha">
+<h2>Criar nova senha</h2>
+Nova senha:<br>
+<input id="rec_senha1" type="password">
+<br><br>
+Confirmar senha:<br>
+<input id="rec_senha2" type="password">
+<br><br>
+<button type="button" onclick="validarRecuperacao()">Salvar nova senha</button>
+</div>
+
+</div>
+
+<script src="test.js"></script>
+<link rel="stylesheet" href="style.css">
+
+</body>
+</html>

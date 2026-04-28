@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Cadastro de eventos</title>
+
+	<style>
+		.etapa {
+			display: none;
+		}
+	</style>
+
+</head>
+
+<body>
+	<h1>Niterói Eventos</h1>
+	<hr>
+
+	<form action="xx" method="post" enctype="multipart/form-data">
+
+		<!-- ETAPA 1 -->
+		<div class="etapa" id="etapa1">
+			<h3>Informações do evento</h3>
+
+			<label>Título</label><br>
+			<input id="inf-titulo" name="titulo" type="text" required><br><br>
+
+			<label>Descrição</label><br>
+			<textarea name="descricao" required></textarea><br><br>
+
+			<label>Segmento</label><br>
+			<select name="segmento" required>
+<option value=""></option>
+<option>Teatro</option>
+<option>Infantil</option>
+<option>Exposição</option>
+<option>Literatura</option>
+<option>Artesanato</option>
+<option>Cinema</option>
+<option>Musica</option>
+<option>Culinária</option>
+<option>Permanente</option>
+<option>Diversos</option>
+</select><br><br>
+
+			<label>Classificação</label><br>
+			<select name="classificacao" required>
+<option value=""></option>
+<option>Livre</option>
+<option>12+</option>
+<option>14+</option>
+<option>16+</option>
+<option>18+</option>
+</select><br><br>
+
+			<label>Imagem</label><br>
+			<input type="file" name="image"><br><br>
+
+			<button type="button" onclick="proximaEtapa(2)">Próximo</button>
+		</div>
+
+
+		<!-- ETAPA 2 -->
+		<div class="etapa" id="etapa2">
+			<h3>Valores e datas</h3>
+
+			<p>O Evento será</p>
+			<input type="radio" id="butG" name="tipo_evento" value="Gratuito">
+			<label for="butG">Gratuito</label>
+
+			<input type="radio" id="butP" name="tipo_evento" value="Pago">
+			<label for="butP">Pago</label>
+
+			<br><br>
+			<label for="preco">Preço (R$)</label>
+			<input type="number" id="preco" name="preco" min="0" step="0.01">
+
+			<br><br>
+			<label id="labelPromo">Promoção</label>
+			<input id="promocao" name="promocao" type="text">
+
+			<br><br>
+			<label>Data início</label>
+			<input name="data_inicio" type="date" required>
+
+			<label>Data fim</label>
+			<input name="data_fim" type="date" required>
+
+			<br><br>
+			<label>Hora início</label>
+			<input name="hora_inicio" type="time" required>
+
+			<label>Hora fim</label>
+			<input name="hora_fim" type="time" required>
+
+			<br><br>
+			<button type="button" onclick="voltarEtapa(1)">Voltar</button>
+			<button type="button" onclick="proximaEtapa(3)">Próximo</button>
+		</div>
+
+
+		<!-- ETAPA 3 -->
+		<div class="etapa" id="etapa3">
+			<h3> Endereço</h3>
+
+			<label>CEP</label>
+			<input id="cep" name="cep" required><br><br>
+
+			<label>Rua</label>
+			<input id="rua" name="rua" readonly required><br><br>
+
+			<label>Bairro</label>
+			<input id="bairro" name="bairro" readonly required><br><br>
+
+			<label>Cidade</label>
+			<input id="cidade" name="cidade" readonly required><br><br>
+
+			<label>Estado</label>
+			<input id="uf" name="estado" readonly required><br><br>
+
+			<label>Ponto de referência</label>
+			<input name="referencia"><br><br>
+
+			<button type="button" onclick="voltarEtapa(2)">Voltar</button>
+			<input type="submit" value="Finalizar Cadastro">
+</div>
+
+	</form>
+
+	<script src="test.js"></script>
+</body>
+
+</html>

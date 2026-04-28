@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="residencia-site">
+	<meta name="keywords" content="eventos, niterói, produções, cadastro">
+	<meta name="author" content="Beatriz Germano">
+	<title>home +</title>
+
+	</head>
+
+<body>
+
+	<!-- Cabeçalho -->
+	<header>
+
+		<img class="Logo" src="/Imagens/logo.png" alt="Logo do Evento">
+
+		<nav>
+			<ul>
+				<li><a href="#Home">Início</a></li>
+				<li><a href="#Cd-ev">Cadastrar Evento</a></li>
+				<li><a href="#Perfil">Perfil</a></li>
+				<li><a href="#Info">Contato</a></li>
+				<li>
+					<img src="/Imagens/menu.png" class="menu-icon" onclick="toggleMenu()" alt="Menu">
+				</li>
+			</ul>
+
+			<ul class="sidebar" id="sidebar">
+				<li>
+					<img src="/Imagens/close.png" class="menu-icon" onclick="toggleMenu()" alt="Fechar">
+				</li>
+				<li><a href="#Home" onclick="toggleMenu()">Início</a></li>
+				<li><a href="#Cd-ev" onclick="toggleMenu()">Cadastrar Evento</a></li>
+				<li><a href="#Perfil" onclick="toggleMenu()">Perfil</a></li>
+				<li><a href="#Info" onclick="toggleMenu()">Contato</a></li>
+			</ul>
+		</nav>
+
+	</header>
+
+	<main>
+
+		<!-- HOME -->
+		<section id="Home">
+			<h2>Faltam X dias e xx:xx horas para o site fechar</h2>
+
+			<h2>Todos eventos</h2>
+
+			<form action="/buscar" method="get">
+				<input type="search" name="buscar" placeholder="Pesquisar evento">
+				<button type="submit">Buscar</button>
+			</form>
+
+			<br>
+
+			<p>Título</p>
+			<p>Descrição</p>
+			<p>imagens selecionadas COMO EXEMPLO</p>
+
+			<img src="https://images.pexels.com/photos/37101660/pexels-photo-37101660.jpeg" 
+			     alt="Imagem de evento exemplo">
+		</section>
+
+		<!-- CADASTRAR EVENTO -->
+		<section id="Cd-ev">
+			<h2>Cadastrar eventos</h2>
+			<p>Ir para página de cadastro completa:</p>
+
+			<a href="../cadastrar.html" target="_blank">
+				<button>Adicionar eventos</button>
+			</a>
+		</section>
+
+		<!-- PERFIL -->
+		<section id="Perfil">
+			<h2>Perfil</h2>
+			<p>Acessar página de perfil:</p>
+
+			<a href="../perfil.html" target="_blank">
+				<button>Ir para Perfil</button>
+			</a>
+		</section>
+
+	</main>
+
+	<hr>
+
+	<!-- Rodapé -->
+	<section id="Info">
+		<h5>Rodapé</h5>
+		<p>Rede social</p>
+		<p>Número de contato</p>
+		<p>Endereço</p>
+	</section>
+
+	<script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+
+</body>
+
+</html>
